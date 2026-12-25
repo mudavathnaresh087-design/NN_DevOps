@@ -1,6 +1,5 @@
-public with sharing class Naresh {
-    public Naresh() {
+public with sharing class naresh {
+    public naresh() {
 
     }
 }
-//sample apex class created by naresh
